@@ -24,10 +24,10 @@ Insulation determines the warmth levels of the sleeping bag. A good insulation w
 
 ### Sleeping bag weight
 
-Campers carry their sleeping bags wherever they go. It means that it is only natural you will want to go with the lightest load on their adventure. The mummy sleeping bags are made of less fabric and thus are lighter in weight. The bags fit around your body just right with no additional spaces. The rectangular sleeping bag, on the other hand, has more fabric. It offers users the luxury of space and flexibility. If you decide to go with the rectangular sleeping bag, you should be prepared to carry on some added weight. 
+Campers carry [their sleeping bags](https://www.linkedin.com/pulse/what-types-sleeping-bags-dave-stenie) wherever they go. It means that it is only natural you will want to go with the lightest load on their adventure. The mummy sleeping bags are made of less fabric and thus are lighter in weight. The bags fit around your body just right with no additional spaces. The rectangular sleeping bag, on the other hand, has more fabric. It offers users the luxury of space and flexibility. If you decide to go with the rectangular sleeping bag, you should be prepared to carry on some added weight. 
 
 ### Accessories
 
 Sleeping bags should come with additional accessories such as a storage bag. These special bags keep the sleeping bags in shape, and they do not lose their fluffy and insulating properties. 
 
-This list is by means exhaustive. There are much more considerations on [how to choose a sleeping bag](https://medium.com/@megacampinglife/how-to-buy-a-good-sleeping-bag-for-camping-d940486592a9). This list, however, provides some of the basic thoughts you should put in the decision to get a sleeping bag. If you follow the above tips and techniques, you will be able to choose the best bag for your needs. If you like our post, please share it to your friends and comment below.
+This list is by means exhaustive. There are much more considerations on how to choose a sleeping bag. This list, however, provides some of the basic thoughts you should put in the decision to get a sleeping bag. If you follow the above tips and techniques, you will be able to choose the best bag for your needs. If you like our post, please share it to your friends and comment below.
