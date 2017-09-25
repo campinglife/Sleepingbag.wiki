@@ -2,7 +2,7 @@ The size of your sleeping bag is dependent on your height. Getting the right siz
 
 Sleeping bags come in three sizes.  There are the standard length, the women’s length, and the extra-large. The standard length supports users who have a maximum length of 185 cm and a width of 160cm. The women’s length supports people with a height of 170cm and a width of 155cm. The extra-large supports people with a length of 200cm and a width of 170cm. 
 
-[Most sleeping bags](http://megacampinglife.com/top-reviews-best-sleeping-bags-camping-buying-guide-2017/) come with zips that allow two bags to be joined. It makes it easier to accommodate different width sizes. There are specific women’s sleeping bags that are usually shorter and wider.  Knowing your height and width is a good start when choosing which sleeping bag to get.  The mummy bag may be a bit restrictive on the width size of its users because it is very narrow. The rectangular shape is more accommodation the width aspect of the user.
+Most [best sleeping bags for camping](http://megacampinglife.com/top-reviews-best-sleeping-bags-camping-buying-guide-2017/) come with zips that allow two bags to be joined. It makes it easier to accommodate different width sizes. There are specific women’s sleeping bags that are usually shorter and wider.  Knowing your height and width is a good start when choosing which sleeping bag to get.  The mummy bag may be a bit restrictive on the width size of its users because it is very narrow. The rectangular shape is more accommodation the width aspect of the user.
 
 ![double sleeping bag ](http://megacampinglife.com/wp-content/uploads/2017/09/double-sleeping-bag-should-i-get.jpg)
 
