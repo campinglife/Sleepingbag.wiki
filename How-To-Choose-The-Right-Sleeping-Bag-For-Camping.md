@@ -5,7 +5,8 @@ When campers pass a long day full of explorations, have a good night’s sleep i
 It’s not too difficult to know [how to choose a sleeping bag](http://megacampinglife.com/how-to-choose-buy-a-sleeping-bag-for-camping/), but firstly you should understand its features. Sleeping bags with several features that make the set complete. Zippers, hoodies, pockets, foot box and pad sleeves. Some sleeping bags allow for two bags to be joined into one through the zippers. You can consider this if you plan to share your bag with someone else. It is also important to note how a zipper opens up. Some open to the left while others open to the right. Depending on your preference, you can then choose which you prefer. 
 
 There are sleeping bags that do not come with a hoodie attached to them. It is a common problem with hybrid sleeping bags. If you are camping in cold places, you must ensure that your sleeping bag comes with a hoodie attached to it. The foot box is meant to allow for a more natural sleeping position. It helps people who sleep on their backs. A foot box ensures more comfort to the user.
-![How To Choose The Right Sleeping Bag For Camping](http://megacampinglife.com/wp-content/uploads/2017/09/How-To-Choose-The-Right-Sleeping-Bag-For-Camping.jpg)
+
+![How To Choose The Right Sleeping Bag For Camping](http://megacampinglife.com/wp-content/uploads/2017/09/choose-a-sleepingbag-a.jpg)
 
 ### Construction
 
@@ -20,7 +21,7 @@ Most sleeping bags come with a temperature rating that gives you a general idea 
 
 Insulation determines the warmth levels of the sleeping bag. A good insulation will ensure that even in the coldest temperatures, your body still stays warm and you enjoy a good night’s rest. This is one factor that you should consider to find the [best sleeping bags for camping](http://megacampinglife.com/top-reviews-best-sleeping-bags-camping-buying-guide-2017/). The down fabric is by far the best insulator. This is because the fabric is very soft, light in weight and can trap and retain heat. The synthetic fabric, on the other hand, provides a greater insulation against water while protecting against heat loss. The synthetic fabric may be a bit stiff compared to the downy. The choice of either of the towed is dependent on the environmental conditions as well as your personal preference.
 
-![Sleeping bag insulation](http://megacampinglife.com/wp-content/uploads/2017/09/How-To-Choose-The-Right-Sleeping-Bag-For-Camping-insulation.jpg)
+![http://megacampinglife.com/wp-content/uploads/2017/09/choose-a-sleepingbag-b.jpg](Choosing the right sleeping bags for camping)
 
 ### Sleeping bag weight
 
