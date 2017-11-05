@@ -16,7 +16,7 @@ The mummy bag you choose should come with some extra inches on the sides. It wil
 
 ### Shoulder girth
 
-Another important measurement to know [how to choose a sleeping bag](https://www.linkedin.com/pulse/how-choose-good-sleeping-bag-camping-dave-stenie/) is the shoulder girth. It refers to the total distance round a sleeping bag in the shoulders area. The male shoulder girth will be larger than the female one. It is important to test the sleeping bag to determine the right girth that is just comfortable.
+Another important measurement to know [how to choose a sleeping bag](https://github.com/campinglife/Sleepingbag/wiki/How-To-Choose-The-Right-Sleeping-Bag-For-Camping) is the shoulder girth. It refers to the total distance round a sleeping bag in the shoulders area. The male shoulder girth will be larger than the female one. It is important to test the sleeping bag to determine the right girth that is just comfortable.
 
 ### Hip girth
 
